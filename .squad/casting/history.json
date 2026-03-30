@@ -1,0 +1,23 @@
+{
+  "universe_usage_history": [
+    {
+      "universe": "Star Trek: TNG",
+      "first_used": "2026-03-16T19:12:00Z",
+      "repo": "winmerge"
+    }
+  ],
+  "assignment_cast_snapshots": {
+    "winmerge-2026-03-16": {
+      "assignment_id": "winmerge-2026-03-16",
+      "universe": "Star Trek: TNG",
+      "timestamp": "2026-03-16T19:12:00Z",
+      "agents": {
+        "picard": "Lead",
+        "data": "Backend Dev",
+        "laforge": "Frontend Dev",
+        "worf": "DevOps",
+        "riker": "Reviewer"
+      }
+    }
+  }
+}

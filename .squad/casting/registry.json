@@ -1,0 +1,44 @@
+{
+  "agents": {
+    "picard": {
+      "persistent_name": "Picard",
+      "universe": "Star Trek: TNG",
+      "role": "lead",
+      "created_at": "2026-03-16T19:12:00Z",
+      "legacy_named": false,
+      "status": "active"
+    },
+    "data": {
+      "persistent_name": "Data",
+      "universe": "Star Trek: TNG",
+      "role": "backend",
+      "created_at": "2026-03-16T19:12:00Z",
+      "legacy_named": false,
+      "status": "active"
+    },
+    "laforge": {
+      "persistent_name": "LaForge",
+      "universe": "Star Trek: TNG",
+      "role": "frontend",
+      "created_at": "2026-03-16T19:12:00Z",
+      "legacy_named": false,
+      "status": "active"
+    },
+    "worf": {
+      "persistent_name": "Worf",
+      "universe": "Star Trek: TNG",
+      "role": "devops",
+      "created_at": "2026-03-16T19:12:00Z",
+      "legacy_named": false,
+      "status": "active"
+    },
+    "riker": {
+      "persistent_name": "Riker",
+      "universe": "Star Trek: TNG",
+      "role": "reviewer",
+      "created_at": "2026-03-16T19:12:00Z",
+      "legacy_named": false,
+      "status": "active"
+    }
+  }
+}
